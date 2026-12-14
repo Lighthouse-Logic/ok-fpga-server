@@ -139,7 +139,7 @@ md5 = "0.8.1"
 # dns-sd-native's builder) to include the A record (pIp4). See ADR-027
 # addendum. The version and features match dns-sd-native's own dependency.
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_NetworkManagement_Dns",
     "Win32_System_SystemInformation",
 ], optional = true }
